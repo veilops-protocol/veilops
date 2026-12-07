@@ -19,17 +19,17 @@
     "framer-motion": "12.43.0",
     "geist": "1.9.2",
     "lucide-react": "0.577.0",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "server-only": "^0.0.1"
   },
   "devDependencies": {
-    "@types/node": "22.20.5",
-    "@types/react": "19.3.0",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "autoprefixer": "10.6.2",
-    "postcss": "8.5.33",
+    "autoprefixer": "10.7.1",
+    "postcss": "8.5.34",
     "tailwindcss": "3.4.19",
     "typescript": "5.9.3"
   }
